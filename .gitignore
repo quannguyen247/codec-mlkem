@@ -1,0 +1,6 @@
+.venv/
+Implementation/logs/*
+Implementation/testbench/result.log
+Implementation/vector/*
+Implementation/logs/*
+!Implementation/vector/codec_test_vectors.py
