@@ -1,0 +1,11 @@
+`ifndef CODEC_DEFS
+`define CODEC_DEFS
+
+`define MLKEM_Q 12'd3329
+`define MLKEM_Q_HALF 12'd1664
+`define MLKEM_COEFF_WIDTH 12
+`define MLKEM_D_WIDTH 4
+`define MLKEM_POLY_COEFFS 256
+`define MLKEM_BIT_BUFFER_WIDTH 24
+
+`endif
